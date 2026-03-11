@@ -1,0 +1,6 @@
+require("config.leader")
+require("config.options")
+require("config.nerdfont")
+require("config.auto-commands")
+require("config.keybinds")
+require("config.lazy")
